@@ -1,0 +1,33 @@
+{
+    "name": "LoveStoryAPI",
+    "version": "2.0.0",
+    "description": "RESTful API untuk manajemen cerita berbasis Node.js.",
+    "homepage": "https://github.com/RozhakDev/LoveStoryAPI#readme",
+    "bugs": {
+        "url": "https://github.com/RozhakDev/LoveStoryAPI/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/RozhakDev/LoveStoryAPI.git"
+    },
+    "license": "ISC",
+    "author": "Rozhak",
+    "type": "module",
+    "main": "src/server.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "dev": "nodemon src/server.js",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "express": "^5.2.1",
+        "nanoid": "^5.1.6"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.0.0",
+        "globals": "^17.3.0",
+        "nodemon": "^3.1.11"
+    }
+}
